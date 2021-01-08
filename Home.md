@@ -16,8 +16,6 @@ CPUID dumps are very difficult to find. Websites that previously offered downloa
 
 You can help by providing your own dumps from computers you have access to. Download and run the CpuIdWin.exe tool (or the CpuIdCon.exe for the command line), tools location given in the Downloads section. Then create an issue in this project with the XML file that you save to disk. Use the default name which contains the vendor string, the processor signature, and the brand description for easy identification and comparison with other CPUs.
 
-Create an issue or a pull request with a CPUID dump. To create a CPUID dump, use the "CpuIdCon.exe" tool. A link to a precompiled version can be found at [GitHub Commit 2ce7cf1](https://github.com/jcurl/CpuId/files/5754194/RJCP.Diagnostics.CpuId.0.8.0.2ce7cf1.zip).
-
 ### What if you don't have Windows?
 
 You can use tools already available for your OS. Raise an issue, described how you got the tool (and if you use the command line, post that too please). 
