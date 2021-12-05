@@ -8,7 +8,12 @@ You can include the CPUID project sources directly in your own code. Or when the
 
 ### Downloads
 
-Before an official release is made, you can download the snapshot [RJCP.Diagnostics.CpuId.0.8.0~89f4176.zip](https://github.com/jcurl/CpuId/files/5787442/RJCP.Diagnostics.CpuId.0.8.0.89f4176.zip) a of 08/Jan/2021. Use the latest version for correct interpretation of data.
+Before an official release is made, you can download the snapshot. Use the latest version for correct interpretation of data.
+
+* 19/Sep/2021: [RJCP.Diagnostics.CpuId.1.0.0-alpha-20210919T191247+gadaa4677 ZIP File](https://github.com/jcurl/RJCP.DLL.CpuId/files/7656566/CpuId.adaa4677.zip)
+* 08/Jan/2021: [RJCP.Diagnostics.CpuId.0.8.0~89f4176 ZIP File](https://github.com/jcurl/CpuId/files/5787442/RJCP.Diagnostics.CpuId.0.8.0.89f4176.zip)
+
+Binaries are strong signed since 19/Sep/2021 and Authenticode is present with my free [CAcert](http://www.cacert.org/) Code Signing Certificate.
 
 ## How You Can Help
 
